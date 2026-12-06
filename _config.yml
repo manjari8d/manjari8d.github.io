@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Manjari Das"
 title_separator          : "-"
 name                     : &name "Manjari Das"
-description              : &description "personal description"
-url                      : https://mqnjqrid.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Manjari Das works on e-commerce search, ranking, and statistical estimation."
+url                      : https://manjari8d.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "mqnjqrid/mqnjqrid.github.io"
+repository               : "manjari8d/manjari8d.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Manjari Das"
   avatar           : "profile.png"
-  bio              : "PhD Student"
-  location         : "Pittsburgh"
-  employer         : "Carnegie Mellon University"
+  bio              : "Senior Data Scientist"
+  location         : ""
+  employer         : "Walmart Global Tech"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=ScrQPVYAAAAJ"
   email            : "manjarid@andrew.cmu.edu"
@@ -96,13 +96,13 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "mqnjqrid"
+  github           : "manjari8d"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      :
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/manjari-das-11a83059"
+  linkedin         : "manjari-das-11a83059"
   orcid            : "https://orcid.org/0000-0002-6781-6368"
   pinterest        :
   soundcloud       :
