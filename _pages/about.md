@@ -1,15 +1,21 @@
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "Search, ranking, and statistical inference"
+excerpt: "Manjari Das is a Senior Data Scientist at Walmart Global Tech working on e-commerce search and product discovery."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
-  
-I’m a Senior Data Scientist at Walmart Global Tech. I work on how shoppers find products, from ranking search filters to building guided search. In one project, we combined customer history and ranking with AI-generated questions and answer options. A shopper’s selection helps determine the next query and question options.
 
-I earned my PhD in Statistics and Data Science at Carnegie Mellon University, where I worked with [Edward H. Kennedy](https://www.ehkennedy.com/) on estimating population size from incomplete observations. My research included developing a doubly robust estimator for capture-recapture studies. I also collaborated on [drpop](https://CRAN.R-project.org/package=drpop), an R package for population-size estimation.
+I’m Manjari Das, a Senior Data Scientist at Walmart Global Tech. I build tools that help shoppers decide what to search for next. My background is in statistics, with a PhD from Carnegie Mellon University.
 
-Before Carnegie Mellon, I studied statistics at the Indian Statistical Institute in Kolkata, earning my bachelor’s degree in 2014 and my master’s in 2016. My research interests include nonparametric statistics, causal inference, and network analysis. Explore my [publications](/publications/) and [teaching](/teaching/).
+## How do you narrow a search?
+
+A shopper may know which product they want once they see it, yet struggle to put that preference into a query. At Walmart, I built a guided search feature that lets shoppers refine results by answering a question. We combine customer history and ranking with AI to generate the question and its answer options. The shopper’s selection guides the next query and the next set of question options.
+
+I also work on two other ways to explore a catalog: ranking filters on search results and suggesting related searches on item pages. [See my industry experience](/cv/).
+
+## How do you count what you can’t observe?
+
+My doctoral research with [Edward H. Kennedy](https://www.ehkennedy.com/) studied how to estimate the size of a population when each available list captures only part of it. We used overlap between lists to develop a doubly robust estimator. You can read the [research paper](https://doi.org/10.1080/01621459.2023.2187814) or try the method in [drpop for R](https://CRAN.R-project.org/package=drpop).
