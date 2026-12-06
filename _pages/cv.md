@@ -1,70 +1,40 @@
 ---
 layout: archive
-title: "CV (Overview)"
+title: "Professional CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Experience
 
-Download the latest CV [here](../files/CV_Manjari_Das.pdf).
- 
-Education
-======
-* Ph.D in Statistics and Data Science, Carnegie Mellon University, 2022 (expected)
-* Masters in Statistics (Math-stat-probability specialization), Indian Statistical Institute, Kolkata, India, 2016
-* Bachelors (Hons.) in Statistics, Indian Statistical Institute, Kolkata, India, 2014
+### Walmart Global Tech · Senior Data Scientist
+August 2022–present
 
-Research and publications
-======
-  <ul>{% for post in site.publications %}
-    {% if post.paperurl != "ongoing" %}
-      {% include archive-single-cv.html %}
-    {% endif %}
-  {% endfor %}</ul>
-  
-Ongoing
-======
-  <ul>{% for post in site.publications %}
-    {% if post.paperurl == "ongoing" %}
-      {% include archive-single-cv.html %}
-    {% endif %}
-  {% endfor %}</ul>
-  
-Software(s)
-======
-* R package [drpop](https://CRAN.R-project.org/package=drpop) (version 0.0.3 on [CRAN](https://CRAN.R-project.org)) to estimate efficient and doubly robust total population size estimate form list data. Development version is on [Github](https://github.com/mqnjqrid/drpop)
-* R package sensipop to perform sensitivity analysis in total population size estimation problems (under development)
-  
-Teaching
-======
-   <ul>{% for post in site.teaching %}
-     {% include archive-single-cv.html %}
-   {% endfor %}</ul>
+- **Guided search.** Built a search feature that combines customer history and ranking with AI-generated questions and answer options. After a shopper selects an answer, AI determines the next query and question options.
+- **Filter ranking.** Developed a pipeline to generate and rank search filters. Automated filter-value ranking and added logic to identify and demote duplicate options.
+- **Related searches.** Used embeddings and approximate nearest neighbor retrieval with Faiss to suggest related searches on item pages.
+- **Experimentation.** Used A/A tests to validate the experimentation pipeline.
 
-As teaching assistant
-======
-   * Modern Regression (Fall 2016, 2017, 2018)
-   * Introduction to Statistical Inference (Spring 2017, 2018)
-   * Probability Theory and Random Processes (Spring 2022), Head TA
-   * Introduction to Probability Modeling (Spring 2019)
-   * Advanced Data Analysis (Spring 2020), Head TA
-   * Engineering Statistics and Quality Control (Fall 2021), Head TA
-   * Deep Learning (Masters of Computational Finance, Summer 2019, Fall 2019)
-   * Machine Learning (Masters of Computational Finance, Fall 2019)
-  
-Industry experience
-======
-* Summer 2020: Data Science Intern at [Upstart Network Inc.](https://www.upstart.com/)
-  * Duties included: Data cleaning, feature extraction, model fitting and analysis.
-* Spring 2015: Winner of [Capital One](https://www.capitalone.com/) Data science competition.
-  * Developed model to identify loan defaulters.
-* Spring 2015: Student researcher at [National Sample Survey Organization](http://mospi.nic.in/NSSOa), India
-  * Duties included: Processing large census data of commodities and analyzing the consumption pattern for different demographics.
+Walmart recognition includes the Make the Difference Excellence Award (Q1 2025) and Bravo Award (Q3 2024).
 
-Leadership
-======
-* General secretary, vice-president and co-treasurer of Carnegie Mellon University Indian Graduate Student Association in 2017, 2018 and 2020.
-* Volunteer at Women in Data Science Conference (WiDS)
+### Carnegie Mellon University · Graduate Research Assistant
+August 2016–May 2022
+
+Developed a doubly robust estimator for population size using capture-recapture data. Evaluated targeted maximum likelihood estimation for HIV prevalence and collaborated on [drpop](https://CRAN.R-project.org/package=drpop), an R package that makes population-size estimation methods available to practitioners.
+
+### Upstart · Data Science Intern
+May–August 2020
+
+Optimized regression models to quantify economic offsets in predictions of customer default rates.
+
+## Education
+
+- **PhD in Statistics and Data Science**, Carnegie Mellon University, 2022
+- **Master’s in Statistics**, Indian Statistical Institute, Kolkata, 2016
+- **Bachelor’s (Honours) in Statistics**, Indian Statistical Institute, Kolkata, 2014
+
+## Research and teaching
+
+Read the [population-size estimation paper](https://doi.org/10.1080/01621459.2023.2187814), explore my [research](/publications/), or see the [courses I taught](/teaching/).
